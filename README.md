@@ -1,5 +1,3 @@
-# Zachary Blasczyk
-
 Senior Engineer II at [CoreWeave](https://www.coreweave.com/). Previously at [Weights & Biases](https://wandb.ai/).
 
 My background is in cloud infrastructure and distributed systems, with experience operating isolated, single-tenant SaaS environments across AWS, Azure, and Google Cloud.
