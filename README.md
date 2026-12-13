@@ -10,9 +10,9 @@ I believe one of the most interesting engineering challenges of the coming decad
 
 ## Selected work
 
-- **[Strata](https://github.com/Niko1221/Strata)** — I contribute to an open-source inference engine for consumer hardware. [My work on Qwen4](https://github.com/Niko1221/Strata/pull/9141) covers CUDA kernel optimization, GPU memory management, and concurrent serving.
-- **[Pi Usage Limits](https://github.com/zacharyblasczyk/pi-usage-limits)** — I built a Pi extension that lets developers compare AI subscription limits and track reset times across providers without leaving the terminal.
-- **pi-daemon** — I’m building a Rust framework that lets coding agents discover tools, coordinate research, and independently verify one another’s findings.
+* **[Strata](https://github.com/Niko1221/Strata)** — I contribute to an open-source inference engine for consumer hardware. [My work on Qwen4](https://github.com/Niko1221/Strata/pull/9141) covers CUDA kernel optimization, GPU memory management, and concurrent serving.
+* **[Pi Usage Limits](https://github.com/zacharyblasczyk/pi-usage-limits)** — I built a Pi extension that lets developers compare AI subscription limits and track reset times across providers without leaving the terminal.
+* **pi-daemon** — I’m building a Rust framework that lets coding agents discover tools, coordinate research, and independently verify one another’s findings.
 
 ## An open question
 
